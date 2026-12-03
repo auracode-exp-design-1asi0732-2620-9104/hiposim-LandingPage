@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>HipoSim | Simulador Independiente de Crédito Hipotecario en Perú</title>
-<meta name="description" content="Simulador hipotecario independiente en Perú. Calcula la TCEA real, seguros y beneficios estatales (Bono Mivivienda) sin sesgo comercial ni registro obligatorio."/>
+<meta name="description" content="Simulador hipotecario independiente en Perú. Calcula tu cuota referencial, el costo total y los beneficios estatales (Bono Mivivienda) sin sesgo comercial ni registro obligatorio."/>
 <meta name="keywords" content="simulador hipotecario, crédito hipotecario Perú, TCEA, Bono Mivivienda, Buen Pagador, hipoteca sin intermediarios"/>
 <meta name="author" content="HipoSim Perú"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
@@ -70,7 +70,7 @@
             </span>
 <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-primary text-label-sm font-label-sm font-medium border border-outline-variant/30">
 <span class="material-symbols-outlined text-[16px] text-secondary" aria-hidden="true">account_balance</span>
-              Tasa referencial de mercado
+              TEA de referencia
             </span>
 <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/50 text-on-secondary-container text-label-sm font-label-sm font-medium border border-secondary/20">
 <span class="material-symbols-outlined text-[16px]" aria-hidden="true">real_estate_agent</span>
@@ -79,11 +79,11 @@
 </div>
 <!-- Headline -->
 <h1 class="text-display-lg font-display-lg text-primary tracking-tight leading-tight mb-5">
-            Conoce el costo real de tu crédito hipotecario antes de hablar con un banco
+            Conoce cuánto pagarías por tu crédito hipotecario antes de hablar con un banco
           </h1>
 <!-- Subtitle -->
 <p class="text-body-lg font-body-lg text-on-surface-variant mb-8 leading-relaxed">
-            Compara de forma 100% independiente la TCEA real, seguros obligatorios y beneficios estatales como el Bono del Buen Pagador en Perú. Sin sesgo comercial y sin intermediarios.
+            Compara de forma 100% independiente tu cuota, el costo total del crédito y beneficios estatales como el Bono del Buen Pagador en Perú. Sin sesgo comercial y sin intermediarios.
           </p>
 <!-- Action CTA -->
 <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-8">
@@ -178,17 +178,17 @@
 <!-- Highlighted Monthly Payment -->
 <div class="mb-4">
 <span class="text-metric-display font-metric-display text-primary font-extrabold tracking-tight" id="cuota-display" aria-label="Cuota mensual">S/ 2,145</span>
-<span class="text-label-sm font-label-sm text-on-surface-variant block mt-0.5">/ mes (incluye desgravamen)</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant block mt-0.5">/ mes (capital e interés, sin seguros)</span>
 </div>
 <!-- Metrics Grid -->
 <div class="space-y-3 pt-3 border-t border-outline-variant/30">
 <div class="flex justify-between items-center text-body-sm font-body-sm">
 <span class="text-on-surface-variant flex items-center gap-1 group relative cursor-help">
-                      TCEA estimada
+                      TEA referencial
                       <span class="material-symbols-outlined text-[15px] text-primary">info</span>
 <!-- Tooltip -->
 <span class="hidden group-hover:block absolute z-20 w-56 p-2 text-label-sm font-label-sm bg-inverse-surface text-inverse-on-surface rounded shadow-lg -top-16 left-0">
-                        ¿Qué es TCEA? Tasa de Costo Efectivo Anual: incluye intereses, seguro de desgravamen, seguro de inmueble y comisiones totales.
+                        ¿Qué es la TEA? Tasa Efectiva Anual: es el interés del crédito. No incluye seguros ni comisiones, que sí forman parte de la TCEA que te dará el banco.
                       </span>
 </span>
 <span class="font-bold text-primary">8.85%</span>
@@ -216,7 +216,7 @@
 </div>
 <!-- Footnote inside calculator -->
 <div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant pt-2 border-t border-outline-variant/20">
-<span>*TCEA referencial. No es una oferta de crédito: cada entidad financiera define su tasa.</span>
+<span>*TEA referencial, sin seguros ni comisiones. No es una oferta de crédito: cada entidad financiera define su tasa, sus seguros y su TCEA.</span>
 <span class="text-secondary font-medium">Método Francés Ordinario</span>
 </div>
 </div>
@@ -270,11 +270,11 @@
           </div>
 <h3 class="text-headline-sm font-headline-sm text-on-surface mb-2 font-bold">Comparación transparente</h3>
 <p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
-            HipoSim calcula cuotas bajo el método francés, seguros de desgravamen reales, pólizas de inmueble y gastos notariales típicos.
+            HipoSim calcula las cuotas con el método francés y te muestra el cronograma, el interés y el costo total del crédito. Los seguros y comisiones del banco se suman aparte.
           </p>
 <div class="mt-4 pt-4 border-t border-outline-variant/20 flex items-center gap-2 text-label-sm font-label-sm text-primary font-medium">
 <span class="material-symbols-outlined text-[16px]">visibility</span>
-            TCEA desglosada
+            Costo total a la vista
           </div>
 </div>
 <!-- Paso 4 -->
@@ -357,7 +357,7 @@
 </li>
 <li class="flex items-start gap-3 text-on-surface">
 <span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">check_circle</span>
-<span><strong>TCEA desglosada al céntimo:</strong> Transparencia total que separa el capital, intereses, seguro de desgravamen y seguro de todo riesgo.</span>
+<span><strong>Cronograma al céntimo:</strong> Cada cuota separa el capital y el interés, y muestra el saldo que queda por pagar.</span>
 </li>
 <li class="flex items-start gap-3 text-on-surface">
 <span class="material-symbols-outlined text-secondary text-[20px] mt-0.5">check_circle</span>
@@ -508,7 +508,7 @@
 </div>
 <h3 class="font-headline-sm text-headline-sm font-bold text-primary mb-3">Historial guardado</h3>
 <p class="text-body-md font-body-md text-on-surface-variant leading-relaxed mb-6">
-            Guarda tus simulaciones favoritas en tu panel y actualízalas automáticamente cuando la SBS publique variaciones en las tasas de interés referenciales.
+            Guarda tus simulaciones en la app de HipoSim y compáralas cuando quieras.
           </p>
 <span class="text-label-md font-label-md font-semibold text-secondary flex items-center gap-1">
             Monitoreo continuo
@@ -522,7 +522,7 @@
 </div>
 <h3 class="font-headline-sm text-headline-sm font-bold text-primary mb-3">Exportar informe PDF para negociar</h3>
 <p class="text-body-md font-body-md text-on-surface-variant leading-relaxed mb-6">
-            Descarga una ficha técnica en PDF con el cronograma y desglose de TCEA para presentarla en ventanilla y exigir a tu banco que iguale o mejore la tasa.
+            Descarga un resumen en PDF con el cronograma de tu simulación para presentarlo en ventanilla y pedirle a tu banco que iguale o mejore la tasa.
           </p>
 <span class="text-label-md font-label-md font-semibold text-secondary flex items-center gap-1">
             Ficha para ventanilla bancaria
@@ -551,7 +551,7 @@
 <span class="material-symbols-outlined text-[20px] group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span>
 </summary>
 <p class="text-body-md font-body-md text-on-surface-variant mt-4 leading-relaxed">
-              La TCEA (Tasa de Costo Efectivo Anual) es el costo real del crédito, incluyendo intereses, seguros obligatorios (desgravamen e inmueble) y comisiones. Es más importante que la TEA porque refleja lo que realmente pagarás. Los bancos destacan la TEA pero ocultan la TCEA en letra chica.
+              La TCEA (Tasa de Costo Efectivo Anual) es el costo real del crédito, incluyendo intereses, seguros obligatorios (desgravamen e inmueble) y comisiones. Es más importante que la TEA porque refleja lo que realmente pagarás. El simulador de HipoSim muestra una TEA referencial: pídele siempre la TCEA a tu banco.
             </p>
 </details>
 <!-- FAQ Item 2 -->
@@ -581,7 +581,7 @@
 <span class="material-symbols-outlined text-[20px] group-open:rotate-180 transition-transform" aria-hidden="true">expand_more</span>
 </summary>
 <p class="text-body-md font-body-md text-on-surface-variant mt-4 leading-relaxed">
-              Los resultados son referenciales y se basan en la TCEA promedio del sistema bancario supervisado por la SBS. Las tasas exactas varían según tu perfil crediticio (edad, ingresos, deuda). Usa estos números para negociar con ventaja en el banco.
+              Los resultados son referenciales: usan una TEA de referencia de 8.85% y no incluyen seguros ni comisiones. Las tasas exactas varían según tu perfil crediticio (edad, ingresos, deuda). Usa estos números para negociar con ventaja en el banco.
             </p>
 </details>
 <!-- FAQ Item 5 -->
@@ -657,7 +657,7 @@
 </div>
 <div>
 <h3 class="font-headline-sm text-headline-sm text-primary font-bold mb-2">2. Carácter Referencial de los Cálculos</h3>
-<p>Todos los resultados del simulador son referenciales. Se basan en fórmulas estándar del sistema financiero peruano y en tasas promedio supervisadas por la SBS. Las tasas, seguros y plazos exactos que ofrezcas los bancos pueden variar según tu perfil crediticio.</p>
+<p>Todos los resultados del simulador son referenciales. Se basan en fórmulas estándar del sistema financiero peruano y en una TEA de referencia definida por HipoSim, sin seguros ni comisiones. Las tasas, seguros y plazos exactos que ofrezcan los bancos pueden variar según tu perfil crediticio.</p>
 </div>
 <div>
 <h3 class="font-headline-sm text-headline-sm text-primary font-bold mb-2">3. Simulación Anónima y Datos Personales</h3>
@@ -754,7 +754,7 @@
 <img alt="HipoSim Logo Oficial" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1WyMFYJ8OLi0SOCuQkjYjCnDXoX9kYYODFR4E7SSEFR5mJmSJdhnxgnlo2ib29N0CDGZl8b9H81SVxeVpKfrMG5bmKV6uzh4GQ58rcL826ENu3UtTbH9-Xh4rE6uncAZiWOqCjDbi9H80Qdaw5BQYZndmV_fw0yExaCSaZZCLGMuv-vyE8GCiopMu70QM_TjFYB38DuzVs7MoyJLDt8jb1QDLltocTEjuNj-dyos9VRWYZwNBeK8wX5JNWa"/>
 </a>
 <p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed max-w-md">
-            HipoSim Perú es una plataforma tecnológica e informativa independiente. No es una entidad bancaria ni financiera, no otorga créditos directamente ni capta fondos del público. Los cálculos se basan en fórmulas financieras estándar y metodologías de la SBS (Superintendencia de Banca, Seguros y AFP).
+            HipoSim Perú es una plataforma tecnológica e informativa independiente. No es una entidad bancaria ni financiera, no otorga créditos directamente ni capta fondos del público. Los cálculos se basan en fórmulas financieras estándar (método francés) y no constituyen una oferta ni una evaluación crediticia.
           </p>
 </div>
 <!-- Columna 2: Enlaces Rápidos (3 cols) -->
@@ -773,7 +773,7 @@
 <ul class="space-y-2 text-label-sm font-label-sm">
 <li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#terminos-seccion">Términos y Condiciones</a></li>
 <li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#privacidad">Privacidad</a></li>
-<li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#como-funciona">Metodología SBS</a></li>
+<li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#como-funciona">Cómo calculamos</a></li>
 <li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#beneficios">Transparencia Financiera</a></li>
 <li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#faq">Preguntas Frecuentes</a></li>
 <li><a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#contacto">Contacto</a></li>
